@@ -450,27 +450,56 @@ footer p{
 
   <article class="rec">
     <div class="rec-top">
-      <h3>Guía de consulta</h3>
-      <span class="rec-kind">Tarjeta de consulta</span>
-      <span class="rec-status">En uso en consulta</span>
+      <h3>dualkinema</h3>
+      <span class="rec-kind">Cinemática con vídeo</span>
+      <span class="rec-status">En desarrollo</span>
     </div>
     <div class="rec-body">
       <div class="rec-prose">
-        <p>Aplicación web instalable, de solo lectura, que reproduce en el móvil la tarjeta de consulta de fisioterapia: banderas rojas, el árbol de decisión hasta el síndrome y las fichas de exploración de cada uno. Seis regiones (hombro, cadera, lumbar, cervical, rodilla, tobillo y pie); la uso durante la visita junto a la ficha en papel.</p>
-        <p>No guarda ningún dato de paciente: el recorrido del árbol vive solo en memoria y se pierde al recargar. Todo el texto clínico sale literal de la tarjeta de origen; la aplicación solo añade la navegación.</p>
+        <p>Análisis cinemático a partir de vídeo, siguiendo marcadores de color colocados sobre la persona. Avanza frame a frame con el tiempo real de cada uno, calcula el ángulo de rodilla filtrado, velocidades y aceleraciones, y combina una vista de perfil con otra frontal sincronizada para medir el valgo dinámico.</p>
+        <p>Todo el procesamiento ocurre en el navegador: los vídeos nunca salen del dispositivo. Exporta los datos a CSV y se instala en el móvil como aplicación.</p>
         <p class="rec-links">
-          <a href="https://physiodevapp.github.io/guia-de-consulta/">Abrir la demo</a>
-          <a href="https://github.com/physiodevapp/guia-de-consulta">Ver el código</a>
+          <a href="https://dualkinema.edu-gamboa-rodriguez.workers.dev">Abrir la demo</a>
+          <a href="https://github.com/physiodevapp/dualkinema">Ver el código</a>
         </p>
       </div>
       <div class="rec-specs">
         <dl>
-          <div><dt>Ámbito</dt><dd>Cribado y árbol diagnóstico en consulta</dd></div>
-          <div><dt>Entrega</dt><dd>PWA instalable, funciona sin conexión</dd></div>
-          <div><dt>Datos</dt><dd>Ninguno: sin almacenamiento, solo lectura</dd></div>
+          <div><dt>Ámbito</dt><dd>Clínica, docencia e investigación</dd></div>
+          <div><dt>Medidas</dt><dd>Ángulo de rodilla y valgo dinámico</dd></div>
+          <div><dt>Datos</dt><dd>Solo en el dispositivo, sin subir vídeo</dd></div>
         </dl>
         <div class="chips">
-          <span>JavaScript</span><span>PWA</span><span>Service Worker</span><span>Python</span><span>jsdom</span>
+          <span>TypeScript</span><span>React</span><span>Vite</span><span>Tailwind</span>
+          <span>Vitest</span><span>Playwright</span><span>IndexedDB</span><span>Cloudflare Workers</span>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="rec">
+    <div class="rec-top">
+      <h3>kinatomia</h3>
+      <span class="rec-kind">Anatomía 3D en movimiento</span>
+      <span class="rec-status">En desarrollo</span>
+    </div>
+    <div class="rec-body">
+      <div class="rec-prose">
+        <p>Visor 3D de anatomía con movimiento articular, en el navegador. Empieza por la rodilla: capas de tejidos, flexión de 0 a 140° y tests clínicos (Lachman, cajones, valgo, varo, rotaciones) en los que cada ligamento toma el color de su alargamiento.</p>
+        <p>Cada cifra del modelo lleva su fuente bibliográfica. Nació dentro de PhysiQ como herramienta para entrenar la exploración y ahora es un proyecto propio.</p>
+        <p class="rec-links">
+          <a href="https://physiodevapp.github.io/kinatomia/">Abrir la demo</a>
+          <a href="https://github.com/physiodevapp/kinatomia">Ver el código</a>
+        </p>
+      </div>
+      <div class="rec-specs">
+        <dl>
+          <div><dt>Ámbito</dt><dd>Docencia y exploración clínica</dd></div>
+          <div><dt>Región</dt><dd>Rodilla; hombro en curso</dd></div>
+          <div><dt>Modelos</dt><dd>Z-Anatomy y BodyParts3D, CC BY-SA</dd></div>
+        </dl>
+        <div class="chips">
+          <span>JavaScript</span><span>three.js</span><span>WebGL</span><span>glTF</span><span>Node.js</span><span>Playwright</span>
         </div>
       </div>
     </div>
@@ -505,27 +534,56 @@ footer p{
 
   <article class="rec">
     <div class="rec-top">
-      <h3>TalkNest</h3>
-      <span class="rec-kind">Mensajería en tiempo real</span>
-      <span class="rec-status">Proyecto full stack</span>
+      <h3>Radiostasis</h3>
+      <span class="rec-kind">Simulador docente</span>
+      <span class="rec-status">Prototipo</span>
     </div>
     <div class="rec-body">
       <div class="rec-prose">
-        <p>Mensajería en tiempo real con salas, autenticación propia y acceso con Google.</p>
-        <p>Mantiene una cola local de mensajes cuando se pierde la conexión y los envía al recuperarla.</p>
+        <p>Simulador web de fisiología para docencia: se giran las «ruedas» de las causas, como en una radio antigua, y se ve cómo responden los mecanismos, los vasos, la presión arterial y la analítica. El primer tema son las causas de la hipertensión arterial.</p>
+        <p>El motor es genérico y está separado de los temas; los casos de referencia del modelo funcionan como batería de tests. Es un modelo cualitativo, no un simulador clínico.</p>
         <p class="rec-links">
-          <a href="https://github.com/physiodevapp/talk-nest">Ver el código</a>
+          <a href="https://radiostasis.edu-gamboa-rodriguez.workers.dev">Abrir la demo</a>
+          <a href="https://github.com/physiodevapp/radiostasis">Ver el código</a>
         </p>
       </div>
       <div class="rec-specs">
         <dl>
-          <div><dt>Transporte</dt><dd>WebSocket con Socket.IO</dd></div>
-          <div><dt>Sesión</dt><dd>JWT propio y OAuth 2.0</dd></div>
-          <div><dt>Sin red</dt><dd>Cola local en IndexedDB</dd></div>
+          <div><dt>Ámbito</dt><dd>Docencia de fisiología</dd></div>
+          <div><dt>Modelo</dt><dd>12 causas, 17 mecanismos, 73 relaciones</dd></div>
+          <div><dt>Interfaz</dt><dd>SVG animado, sin framework</dd></div>
         </dl>
         <div class="chips">
-          <span>Node.js</span><span>Express</span><span>Socket.IO</span><span>JWT</span>
-          <span>OAuth 2.0</span><span>IndexedDB</span><span>AWS EC2</span><span>GitHub Actions</span>
+          <span>TypeScript</span><span>Vite</span><span>SVG</span><span>Vitest</span>
+          <span>GitHub Actions</span><span>Cloudflare Workers</span>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="rec">
+    <div class="rec-top">
+      <h3>Cuadraditos</h3>
+      <span class="rec-kind">Seguimiento de hábitos</span>
+      <span class="rec-status">En uso personal</span>
+    </div>
+    <div class="rec-body">
+      <div class="rec-prose">
+        <p>Seguimiento diario de objetivos con una cuadrícula al estilo de la de contribuciones de GitHub: un cuadrado por día cumplido, más intenso cuanto más se ha hecho. Cada objetivo tiene sus días por semana y su recordatorio con avisos nativos en el móvil.</p>
+        <p>Funciona entero en Cloudflare, sin servidor propio. Los avisos se cifran y firman con WebCrypto, sin librerías, y una IA propone alternativas para los días difíciles.</p>
+        <p class="rec-links">
+          <a href="https://github.com/physiodevapp/cuadraditos">Ver el código</a>
+        </p>
+      </div>
+      <div class="rec-specs">
+        <dl>
+          <div><dt>Entrega</dt><dd>PWA con avisos Web Push</dd></div>
+          <div><dt>Datos</dt><dd>Cloudflare D1, acceso con Cloudflare Access</dd></div>
+          <div><dt>IA</dt><dd>API de Anthropic, sin datos personales</dd></div>
+        </dl>
+        <div class="chips">
+          <span>JavaScript</span><span>PWA</span><span>Web Push</span><span>Cloudflare Workers</span>
+          <span>Cloudflare D1</span><span>Claude API</span>
         </div>
       </div>
     </div>
@@ -549,10 +607,10 @@ footer p{
 <section><div class="wrap">
   <h2 class="sec-head">Herramientas</h2>
   <dl class="matrix">
-    <div><dt>Front-end</dt><dd>JavaScript · TypeScript · React · Next.js · Redux · HTML · CSS · PWA</dd></div>
-    <div><dt>Back-end y datos</dt><dd>Node.js · Express · PHP/Laravel · MySQL · MongoDB · Supabase · Cloudflare Workers</dd></div>
+    <div><dt>Front-end</dt><dd>JavaScript · TypeScript · React · Next.js · Redux · HTML · CSS · PWA · three.js</dd></div>
+    <div><dt>Back-end y datos</dt><dd>Node.js · Express · PHP/Laravel · MySQL · MongoDB · Supabase · Cloudflare Workers · Cloudflare D1</dd></div>
     <div><dt>Sensores y análisis</dt><dd>Web Bluetooth · acelerometría · TensorFlow.js · OpenCV.js · plataformas de fuerza · sensores inerciales</dd></div>
-    <div><dt>Despliegue</dt><dd>Git · GitHub Actions · GitHub Pages · AWS Lambda · S3 · EC2</dd></div>
+    <div><dt>Despliegue</dt><dd>Git · GitHub Actions · GitHub Pages · Cloudflare Workers · AWS Lambda · S3 · EC2</dd></div>
     <div><dt>Formación</dt><dd>Bootcamp Full-Stack, Ironhack (2023) · Programa Full Stack, OXYGEN Academy (2024) · Diplomado en Fisioterapia, con máster en fisioterapia del dolor</dd></div>
   </dl>
 </div></section>
